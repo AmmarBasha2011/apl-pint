@@ -1,0 +1,20 @@
+{
+  "name": "pint",
+  "package": "pint",
+  "version": "1.0.0",
+  "title": "مكتبة pint — وحدات القياس للغة APL",
+  "description": "وحدات القياس. كلمات عربية للغة APL تلف حزمة pint.",
+  "entry": "pint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pint"
+}
